@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://l8xuejeb7hvl"]
+
+[ext_resource type="Script" uid="uid://b8yhxsgxhh5n" path="res://scripts/spark_reveal_scene.gd" id="1_ulai6"]
+
+[node name="SparkRevealScene" type="Control" unique_id=1087970444]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ulai6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1097518957]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.078431375, 0.09411765, 0.14901961, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=283929674]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=704422268]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=448326776]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 50
+text = "Секрет твоей Искры"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer" unique_id=820108445]
+custom_minimum_size = Vector2(800, 400)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ResultText" type="RichTextLabel" parent="MarginContainer/VBoxContainer/ScrollContainer" unique_id=1781685571]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+theme_override_font_sizes/normal_font_size = 22
+theme_override_font_sizes/bold_font_size = 22
+theme_override_font_sizes/bold_italics_font_size = 22
+theme_override_font_sizes/italics_font_size = 22
+theme_override_font_sizes/mono_font_size = 2
+text = "Айлория вслушивается в твои ответы..."
+fit_content = true
+scroll_active = false
+autowrap_mode = 2
+
+[node name="ContinueButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=987103109]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 25
+text = "Войти в Пространство Грёз"
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=902144398]

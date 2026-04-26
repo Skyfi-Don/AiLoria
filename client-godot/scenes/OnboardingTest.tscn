@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://dijymtk8ykt3h"]
+
+[ext_resource type="Script" uid="uid://qo00byvtjd3t" path="res://scripts/Onboarding_test.gd" id="1_gw5tt"]
+
+[node name="OnboardingTest" type="Control" unique_id=1920106561]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gw5tt")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=824370255]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.078431375, 0.09411765, 0.14901961, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=654495745]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 250
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 250
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=391174883]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1792846730]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 70
+text = "Первый ключ"
+
+[node name="QuestionLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1031371831]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_font_sizes/normal_font_size = 35
+theme_override_font_sizes/bold_font_size = 35
+theme_override_font_sizes/bold_italics_font_size = 35
+theme_override_font_sizes/italics_font_size = 35
+theme_override_font_sizes/mono_font_size = 35
+text = "Как мне называть тебя?"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="AnswerInput" type="LineEdit" parent="MarginContainer/VBoxContainer" unique_id=1922434271]
+clip_contents = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Введите имя..."
+alignment = 1
+keep_editing_on_text_submit = true
+
+[node name="NextButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=604342656]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 40
+text = "Далее"
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=157587248]
